@@ -3,14 +3,12 @@
 </p>
 
 <p align="center">
-  Fullstack engineer (TypeScript · React · Node.js) with a background in streaming &amp; Smart TV apps, currently building AI agent tooling.
+  Fullstack engineer (TypeScript · React · Node.js · Python) with a background in streaming &amp; Smart TV apps, currently building AI agent tooling.
 </p>
 
-<!-- TODO: contact links — replace and uncomment
 <p align="center">
-  <a href="TODO">Portfolio</a> · <a href="TODO">LinkedIn</a> · <a href="mailto:TODO">Email</a>
+  <a href="https://www.akiranguyen.biz/">Portfolio</a> · <a href="https://www.linkedin.com/in/ho%C3%A0ng-nguy%E1%BB%85n-876a12257/">LinkedIn</a> · <a href="mailto:viethoangd836@gmail.com">Email</a>
 </p>
--->
 
 ## What I've worked on
 
@@ -22,11 +20,11 @@
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,sass,nodejs,express,mongodb,graphql,docker" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,vue,tailwind,sass,nodejs,express,mongodb,graphql,docker" alt="Tech stack icons" />
 </p>
 
 **Frontend** · React · Next.js · Vue · Tailwind CSS · SASS<br/>
-**Backend** · Node.js · Express · MongoDB · GraphQL · Socket.IO <!-- TODO: add database/cloud you use at work --><br/>
+**Backend** · Node.js · Python · Express · MongoDB · GraphQL · Socket.IO <!-- TODO: add database/cloud you use at work --><br/>
 **Infra** · Docker
 
 <br/>
