@@ -15,34 +15,9 @@
 ## What I've worked on
 
 <!-- TODO: Streaming/OTT — 1–2 lines: product, platform (Smart TV / web), scale, hardest problem solved -->
-- **Streaming & real-time** — Smart TV apps with remote-control spatial navigation; WebRTC voice meetings ([webRTC](https://github.com/Zysd836/webRTC)).
-- **Backend** — REST APIs with Node.js, Express and MongoDB ([nodejs-backend-template](https://github.com/Zysd836/nodejs-backend-template)).
-- **AI tooling** — MCP server generation from OpenAPI specs ([mcp-hub](https://github.com/Zysd836/mcp-hub)) and coding-agent orchestration ([agent-orchestrator](https://github.com/Zysd836/agent-orchestrator)).
-
-## Featured projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/Zysd836/mcp-hub">mcp-hub</a></b><br/>
-      Generate production-ready MCP servers from any OpenAPI spec. The distribution layer for agent-native APIs.
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/Zysd836/agent-orchestrator">agent-orchestrator</a></b><br/>
-      MCP server that lets Claude Code dispatch coding tasks to Copilot/Codex and apply diffs after review.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/Zysd836/webRTC">webRTC</a></b><br/>
-      Real-time voice meetings with WebRTC: Node.js + Socket.IO signaling server and React/TypeScript client.
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/Zysd836/nodejs-backend-template">nodejs-backend-template</a></b><br/>
-      Production-ready REST API template: Node.js, TypeScript, Express, MongoDB/Mongoose, auth middleware.
-    </td>
-  </tr>
-</table>
+- **Streaming & real-time** — Smart TV apps with remote-control spatial navigation; real-time voice meetings with WebRTC.
+- **Backend** — REST APIs with Node.js, Express and MongoDB.
+- **AI tooling** — MCP server generation from OpenAPI specs ([mcp-hub](https://github.com/Zysd836/mcp-hub)) and coding-agent orchestration.
 
 ## Stack
 
